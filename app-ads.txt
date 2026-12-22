@@ -1,0 +1,4 @@
+# 파고파고 두더지 — app-ads.txt (Google AdMob)
+# 게시자 ID: pub-3894700594304831 · 스튜디오: JAMSTORY (jamstory.help@gmail.com)
+# 게시 위치: https://jamstoryhelp-cmd.github.io/app-ads.txt
+google.com, pub-3894700594304831, DIRECT, f08c47fec0942fa0
