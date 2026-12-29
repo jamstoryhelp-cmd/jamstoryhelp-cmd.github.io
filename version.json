@@ -1,0 +1,17 @@
+{
+  "minVersionCode": 12,
+  "latestVersionCode": 12,
+  "latestVersionName": "1.0.11",
+  "badge": "새 버전 안내",
+  "title": "새 버전이 도착했어요!",
+  "body": "잠깐만 업데이트하고 다시 파러 가요.",
+  "button": "지금 업데이트",
+  "note": "업데이트를 마치면 이어서 바로 플레이할 수 있어요.",
+  "storeMarket": "market://details?id=com.pagopago.mole",
+  "storeWeb": "https://play.google.com/store/apps/details?id=com.pagopago.mole",
+  "message": "잠깐만 업데이트하고 다시 파러 가요.",
+  "buttonText": "지금 업데이트",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.pagopago.mole",
+  "marketUrl": "market://details?id=com.pagopago.mole",
+  "updatedAt": "2026-12-29"
+}
